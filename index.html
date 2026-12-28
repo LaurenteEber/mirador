@@ -166,6 +166,8 @@ details.fu summary,.tv summary,.sim summary{cursor:pointer;min-height:32px;paddi
 /* papel */
 #hoja{display:none}
 @page{size:A4;margin:12mm 14mm 12mm}
+/* Menú de secciones fijo al bajar. En celular ya queda fijo el de abajo. */
+@media screen and (min-width:900px) and (min-height:480px){html{scroll-padding-top:86px}.hd{position:sticky;top:0;z-index:19}.cr.h{top:66px}}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{padding:0!important;font-size:11pt;line-height:1.4;color:#000}.abajo,#aviso,.lee,.top,.hd,.franja,.pie,.uti,.salto,.im,.btn,.bt,.pai,.dis,.sel,.chips,main select,main input[type=search]{display:none!important}
 #hoja{display:block}.conhoja #v{display:none!important}
 .hca{display:grid;grid-template-columns:auto 1fr auto;gap:12pt;align-items:center;border-bottom:1.5pt solid var(--tinta);padding-bottom:7pt;margin-bottom:10pt;font-size:8.5pt;line-height:1.35}.hca b{display:block;font-size:10pt}.hca .mk svg:first-child{width:36px;height:24px}.hca .mk svg:last-child{width:88px;height:18px}.hfe{text-align:right;color:#4F372F}
